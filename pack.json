@@ -1,0 +1,3489 @@
+{
+ "formato": 1,
+ "versao": "2026.12.25-3",
+ "servidor": {
+  "nome": "Narkevitz",
+  "ip": "163.176.34.176",
+  "porta": 25565
+ },
+ "minecraft": "1.20.1",
+ "forge": {
+  "versao": "1.20.1-47.4.23",
+  "id": "1.20.1-forge-47.4.23",
+  "url": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.23/forge-1.20.1-47.4.23-installer.jar",
+  "s": "ed31ce02ac69176f34353235cb2508d5a0f1e088"
+ },
+ "zip": {
+  "s": "af116700bed4770204cedc16509c74de343f9fef",
+  "t": 324347,
+  "git": [
+   "arquivos/af116700bed4770204cedc16509c74de343f9fef.zip"
+  ]
+ },
+ "arquivos": [
+  {
+   "p": "config/Mekanism/client.toml",
+   "s": "9755813f973b050413c1b673706e93ae4ea7ae55",
+   "t": 4293,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/common.toml",
+   "s": "a54f0be1038b2e4100e161f8bd925742f3912ef0",
+   "t": 693,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/gear.toml",
+   "s": "2db94fe13a212a353f51b1dc0ed0f93aa53e622b",
+   "t": 12489,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/general.toml",
+   "s": "c8d71509dbd6d7c1fa1b850b09389b9e48fa9cc9",
+   "t": 11273,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/generator-storage.toml",
+   "s": "2570f2497f76681bef61996c0fedb12aac3cd01f",
+   "t": 403,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/generators-gear.toml",
+   "s": "1584e3b0e83d0d09ef42e74adc4fc1d6737b9ff1",
+   "t": 781,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/generators.toml",
+   "s": "8916a61adfe8104e01887b76e59b4706ee05c6ad",
+   "t": 7193,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/machine-storage.toml",
+   "s": "173bf6c23d83a7f739aba296a6d339cdb69818de",
+   "t": 2424,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/machine-usage.toml",
+   "s": "ccca961188555f9723457d834d80023bec88f2f9",
+   "t": 2614,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/tiers.toml",
+   "s": "66f6495765118b9323da477d2705404a42d987b5",
+   "t": 9279,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/Mekanism/world.toml",
+   "s": "b9901a2bc6ef8d34530486efbd6d42dd62097537",
+   "t": 18322,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/MouseTweaks.cfg",
+   "s": "651b3e4db2d430dc1da3566b2984b264061a6794",
+   "t": 135,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/ProjectE/custom_emc.json",
+   "s": "c4c8162048811631e8f60a672459c28975a666f4",
+   "t": 1365,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ad_astra-client.jsonc",
+   "s": "e3d7c5318fe99c38b82499c1d98f45cf31663505",
+   "t": 493,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ad_astra.jsonc",
+   "s": "279a19d8d801d769333df955a1345f8c99ea968c",
+   "t": 3039,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/antiqueatlas-common.toml",
+   "s": "7839e9d838dafd61721549e48a84a6dceefb88e2",
+   "t": 7840,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/apoli-client.toml",
+   "s": "e3b1708330482bfe558e06faf40032f3473322d2",
+   "t": 147,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/apoli-common.toml",
+   "s": "1bb74f73fbf2884a905f9966178652e261af3190",
+   "t": 92,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/appleskin-client.toml",
+   "s": "01ddb88e420140c33e4cfc0c105edd6e40a5f2c7",
+   "t": 1361,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental-client.toml",
+   "s": "af09689e26c4ea76598378038c0982076bf9b34a",
+   "t": 215,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental-common.toml",
+   "s": "dd3b76fbcbc328eea9072d07f643e495f9273d40",
+   "t": 3145,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_aerial_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_aquatic_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_arc_projectile.toml",
+   "s": "f7267d8d583b96c4c4bf83b362640a51f9589622",
+   "t": 733,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_bubble_shield.toml",
+   "s": "b387d8454c90a0e27fdc82d240a1701b50f249c1",
+   "t": 1044,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_charm.toml",
+   "s": "898eec08c6109ce98af9f587621d09cae7949f85",
+   "t": 1029,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_conjure_terrain.toml",
+   "s": "9792760a28a1aab79cc5538e1db75e18ef118972",
+   "t": 816,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_discharge.toml",
+   "s": "820fa1ed9dbafdef125e2621b7a79a72014e00d9",
+   "t": 1039,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_envenom.toml",
+   "s": "5632fc3cead5a7e37cd76143f9a8ea6ec7a4d44a",
+   "t": 918,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_fiery_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_homing_projectile.toml",
+   "s": "31f7c17a4372e4498db0123aadf3756549e7cac1",
+   "t": 761,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_insect_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_life_link.toml",
+   "s": "eca40d0fe39e068c5098f50bf072babf9f7aaf3a",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_aerial_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_aquatic_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_fiery_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_insect_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_summon_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_not_undead_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_phantom_grasp.toml",
+   "s": "a1de6344d2c45fa647116e723f82df3b21b42bd8",
+   "t": 939,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_poison_spores.toml",
+   "s": "cb7293afc973e825189e490ebbb4e486d509d2d0",
+   "t": 1038,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_propagator_arc.toml",
+   "s": "b1c2e29173d7a75a36356c654ee66bb92aa28670",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_propagator_homing.toml",
+   "s": "8fb766d87c1ed03fe2665c1df88559c9990061c8",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_spark.toml",
+   "s": "430682266f9053a4fb3330a1096a9124a4e07cff",
+   "t": 1039,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_spike.toml",
+   "s": "5687c823069afec46f89831714ed2119521cde0d",
+   "t": 974,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_summon_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_undead_filter.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_elemental/glyph_watery_grave.toml",
+   "s": "2a9d58a091eae099b35646dade61250b0da71c06",
+   "t": 1039,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau-client.toml",
+   "s": "1a6688ca0c35a44de89e07a2ef52e29ed82a607c",
+   "t": 2333,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau-common.toml",
+   "s": "1b07a9d12410301a15f1120377ad1b94463ce56a",
+   "t": 2363,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau-server.toml",
+   "s": "ee8fe79d923b0b5c904988a0138142d80e45ef0a",
+   "t": 1564,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/burst.toml",
+   "s": "781b7a85799fb0471b7ac0676ed7ee2c818409c6",
+   "t": 833,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_accelerate.toml",
+   "s": "b2becc26ce178d0bd47dd60c63479a84f8ac4f9e",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_amplify.toml",
+   "s": "d0b37faf145d37b1beaf887f9fdee3e2b1aca2ca",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_animate_block.toml",
+   "s": "a598734d163f2a238a193296856f5179cc3f7f4d",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_aoe.toml",
+   "s": "3ac10e08089d6a532e8b63ac3573b90896f54f24",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_blink.toml",
+   "s": "67fe4b975de5d3c902865c9eb23b6c8765b928db",
+   "t": 888,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_bounce.toml",
+   "s": "54a1f0c8bc1dff4043b564a3154cf6dfc34c5fb2",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_break.toml",
+   "s": "a0516cf13152b547511bfd1b7b7e771b161e9539",
+   "t": 815,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_cold_snap.toml",
+   "s": "0c8ead56afeea87d12858dfc4347003b1b530f14",
+   "t": 1065,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_conjure_water.toml",
+   "s": "aa377edfe9bb330d8a7faa3ae2e14d3386ee8366",
+   "t": 920,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_craft.toml",
+   "s": "2cd7b33207d100f2eddcec07cf054870698f959b",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_crush.toml",
+   "s": "11d8dec9cd941807144a0fec6fa15f886a0edf80",
+   "t": 907,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_cut.toml",
+   "s": "a09ddf9dd2d1ecd5867999414a93d0f43635fa7b",
+   "t": 906,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_dampen.toml",
+   "s": "58f299b05bfef06cdbc4a258e2450f231b71525f",
+   "t": 323,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_decelerate.toml",
+   "s": "ac29e1e05bbacc5686004d8bc26783c8a6cd0552",
+   "t": 323,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_delay.toml",
+   "s": "9f48d7dc0d4f6a145c7789715e15030180c55035",
+   "t": 976,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_dispel.toml",
+   "s": "ee61263339855713e4f8bd829c3fe5baf872b457",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_duration_down.toml",
+   "s": "7d0121f978faa8d6889cdb80002e8e4f0332e4e0",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_ender_inventory.toml",
+   "s": "3d85bc4f02f32d2d24ce4e85678ba4a41b0fa2b3",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_evaporate.toml",
+   "s": "2cd7b33207d100f2eddcec07cf054870698f959b",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_exchange.toml",
+   "s": "3d85bc4f02f32d2d24ce4e85678ba4a41b0fa2b3",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_explosion.toml",
+   "s": "24590288ee4c2ea26f1f4f194be27e72431e520a",
+   "t": 1117,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_extend_time.toml",
+   "s": "b2becc26ce178d0bd47dd60c63479a84f8ac4f9e",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_extract.toml",
+   "s": "a71a2518696b20c8a40ee66891b520bd5d0b94d8",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_fangs.toml",
+   "s": "d93ae7b6453df8d82fbd9cf3a89c3980b74ae5a2",
+   "t": 907,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_fell.toml",
+   "s": "51439d75b3c543507cac82a101fe99c815300820",
+   "t": 921,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_firework.toml",
+   "s": "d6bc201463ddab601163e81e7dd1475cb807125f",
+   "t": 816,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_flare.toml",
+   "s": "543ab5d8c72a6beb108e9ea6ca86dee14e426331",
+   "t": 975,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_fortune.toml",
+   "s": "0dd3e2231c53cc9bc643f710b96ad660ff9dad93",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_freeze.toml",
+   "s": "7abe4d9a57fd215db35c5c5b67c19485f6c12899",
+   "t": 950,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_glide.toml",
+   "s": "15148f58b971d8d17b796e44a353d0059ab55098",
+   "t": 923,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_gravity.toml",
+   "s": "f3bae53134f09cc5c1e2bdab95145addcafdf7de",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_grow.toml",
+   "s": "6afe944b6f697d538274f3279cec973c43c48655",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_gust.toml",
+   "s": "5164115544d9739c3d8b052495bc802862cfea6e",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_harm.toml",
+   "s": "12b3ee2de187fbeb7606966224563dc255586a61",
+   "t": 1037,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_harvest.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_heal.toml",
+   "s": "c1475bec78b14d5f13d44fcc12b7704002e92d87",
+   "t": 910,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_hex.toml",
+   "s": "03bdd334c0723203b2224e4ea276968afc0b2c94",
+   "t": 949,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_ignite.toml",
+   "s": "ec4f10f894aea95638b124a1dd8a1f2ba1c5d7fb",
+   "t": 918,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_infuse.toml",
+   "s": "185b72f3e29ac3e3fe5cf76ff0864a098bea7e5d",
+   "t": 847,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_intangible.toml",
+   "s": "fd301936c8e9584a2dd19a2686df4128b76e7c57",
+   "t": 909,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_interact.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_invisibility.toml",
+   "s": "e016b529ff5b1168199e522575af812b6cb91bce",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_launch.toml",
+   "s": "2365b215380aee46315f730e665f485cd56e253f",
+   "t": 912,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_leap.toml",
+   "s": "7b284c7e9e649fee065a55029f7124db6deda558",
+   "t": 1005,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_light.toml",
+   "s": "d6728aeb7bacbc4cfa08e877ca9ef649da87134d",
+   "t": 948,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_lightning.toml",
+   "s": "724cea451f44e6d15fd9698d37a6b453ffa98b53",
+   "t": 998,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_linger.toml",
+   "s": "96fdaa70883d1ee3bde6def99d68ba4bc36cda55",
+   "t": 781,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_name.toml",
+   "s": "3b8d9e25452224db19c160fd003c3aa36483d263",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_orbit.toml",
+   "s": "3d1ef2eeff9345b9e26db4b275229718235ea14e",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_phantom_block.toml",
+   "s": "4b336688004f8bf1b98432a6328fab08dfbc7161",
+   "t": 815,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_pickup.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_pierce.toml",
+   "s": "d8aec40921197fb0c225a51766395c52537acbcd",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_place_block.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_projectile.toml",
+   "s": "491c3a7744b540351a557683ae1d36220fe5638a",
+   "t": 732,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_pull.toml",
+   "s": "3e22cf5c531459eb85ea5308aa920cc164be6362",
+   "t": 917,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_randomize.toml",
+   "s": "9c54109873d44a0649933ac91e942ae7d9cd941d",
+   "t": 323,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_redstone_signal.toml",
+   "s": "29ec71e9622b5c80cb4c47cebf32a18894f70ad8",
+   "t": 906,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_rotate.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_rune.toml",
+   "s": "ee61263339855713e4f8bd829c3fe5baf872b457",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_self.toml",
+   "s": "b60930cffc78a3c56377d8574e21c3aa4787399d",
+   "t": 651,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_sense_magic.toml",
+   "s": "a1f2009e897b322b12550084d78be269fc12bff7",
+   "t": 920,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_sensitive.toml",
+   "s": "d070fcabfd84e2030bf26779ab81f8332599518f",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_slowfall.toml",
+   "s": "e016b529ff5b1168199e522575af812b6cb91bce",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_smelt.toml",
+   "s": "69c3ccc0ca8ea308dafcc271849ff51ee28bd7ad",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_snare.toml",
+   "s": "994b84448af30fb4339068312743d18cf74bdb21",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_split.toml",
+   "s": "05de607825583f0c12577b9cd8c8af05412ef328",
+   "t": 324,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_summon_decoy.toml",
+   "s": "e451ecd54095df19e549df1a4707233fb531db24",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_summon_steed.toml",
+   "s": "c3802f7499f8828a0d2864fb6e9db542a1f5f320",
+   "t": 917,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_summon_undead.toml",
+   "s": "9927611fa0f7a396b101e0821ab41cc40e700e6d",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_summon_vex.toml",
+   "s": "9927611fa0f7a396b101e0821ab41cc40e700e6d",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_summon_wolves.toml",
+   "s": "a0a344a544b56d29645ff30c7027549a7db69837",
+   "t": 915,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_toss.toml",
+   "s": "3a4134cc6d39e9a049e58e03330969ceb9661f3d",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_touch.toml",
+   "s": "34700f4f951dc1d7bcb5e92cdae4c2eb5f066e2a",
+   "t": 650,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_underfoot.toml",
+   "s": "b93493baa5f4e5ed681e9c8c4faac27674c078eb",
+   "t": 651,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_wall.toml",
+   "s": "4025a2e4e1fea7663df1204312abdbbc5254f28c",
+   "t": 807,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_wind_shear.toml",
+   "s": "6293dd72b0c43e421ef77076431ccab8f185d1e7",
+   "t": 996,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/glyph_wither.toml",
+   "s": "03bdd334c0723203b2224e4ea276968afc0b2c94",
+   "t": 949,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/reset.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/rewind.toml",
+   "s": "b9024d4c5ecb49e35caaf13a3b042fed5cca256d",
+   "t": 1237,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ars_nouveau/wololo.toml",
+   "s": "ee61263339855713e4f8bd829c3fe5baf872b457",
+   "t": 787,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/arsomega/glyph_flatten.toml",
+   "s": "11d8dec9cd941807144a0fec6fa15f886a0edf80",
+   "t": 907,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/arsomega/glyph_propagate_projectile.toml",
+   "s": "69c3ccc0ca8ea308dafcc271849ff51ee28bd7ad",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/arsomega/glyph_propagate_self.toml",
+   "s": "69c3ccc0ca8ea308dafcc271849ff51ee28bd7ad",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/arsomega/glyph_propagate_underfoot.toml",
+   "s": "69c3ccc0ca8ea308dafcc271849ff51ee28bd7ad",
+   "t": 788,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/bosses-arenas.toml",
+   "s": "9af476ead992b4cf866a0f63f7dd317ce40157e6",
+   "t": 501,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/bosses-common.toml",
+   "s": "fc5a9f70536253d5af0a567f1adadbce4c6f8910",
+   "t": 6526,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/brandon3055/BrandonsCore.cfg",
+   "s": "e9202151ec183f2ae2db367cfb2c75f19a86d788",
+   "t": 754,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/brandon3055/DraconicEvolution.cfg",
+   "s": "54769c28d0af864e275da2113022aeca3752041f",
+   "t": 17047,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/buildersdelight-common.toml",
+   "s": "a03b766f0f0f9b4b4b594780e20366b60ca1ea09",
+   "t": 203,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/calio-common.toml",
+   "s": "0a5e542b6129f3f88cb3a6309cd7ea110a3d2bbd",
+   "t": 176,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/camera-client.toml",
+   "s": "7fd9a28417fc41069ce740236711778bb902af36",
+   "t": 283,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/carryon-client.toml",
+   "s": "9fb9fbd6e6ec34a8f19e6a1e3adc113119448bec",
+   "t": 590,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/carryon-common.toml",
+   "s": "d091d3a1dd77efc1dfe683b5142fba2ed2bf1c7e",
+   "t": 7153,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ccl.cfg",
+   "s": "e5ca72398c410b38b2f9cedf73c2a1bbd7d48a35",
+   "t": 446,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/chat_heads.json5",
+   "s": "1fbe7a72d52b51ca9a8a598cf67ed28caa3ed87f",
+   "t": 229,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/cinematic_respawn.properties",
+   "s": "40e76d2cb41982451f11224af28f67f45c782704",
+   "t": 131,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/collective.json5",
+   "s": "c1624f54bd7a0d62ba11ec281fb6baf6901874ac",
+   "t": 2471,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/connectivity.json",
+   "s": "2a83eeb5b94d20a8a0c381136b3e359948aaa129",
+   "t": 1812,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/connector.json",
+   "s": "23753ccb810b4975165448040217d5c5d55a8322",
+   "t": 144,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/connectorextras_energy_bridge-common.toml",
+   "s": "615697114a105b9baf73d3b15687abc13c741bcd",
+   "t": 345,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/create-client.toml",
+   "s": "f0e3b28d365068349fb5c06215da6f76dfd4497c",
+   "t": 4397,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/create-common.toml",
+   "s": "41cda6916fe6ee82d14411d094f884862ef2b3de",
+   "t": 157,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/createlazytick-client.toml",
+   "s": "2e9a0065436cbb20b9d042590bb023be4d834a2b",
+   "t": 1057,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/cupboard.json",
+   "s": "59466d6fea4d5393a2ad551ce569e4c44340fdca",
+   "t": 1355,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/curios-client.toml",
+   "s": "3034250c05362494c9f366e5cca449dcea88885d",
+   "t": 706,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/curios-common.toml",
+   "s": "71b3af0db517d1651174a40732633899cbabc927",
+   "t": 161,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/dd_mosaic_glass-common.toml",
+   "s": "8273389530b27b8f562eac518d5603dbc283a9a8",
+   "t": 535,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/doubledoors.json5",
+   "s": "637a177420ad5471e1e421479677f51c8715cd8c",
+   "t": 981,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/enchdesc.json",
+   "s": "171e9e9bf1c0eb070d19730bf2eb2a2e049bfbbb",
+   "t": 189,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/entityculling.json",
+   "s": "06318afd00ffe39369a814a689b78d9de15c9bea",
+   "t": 2228,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/exposure-client.toml",
+   "s": "758080d3dcf90504b8ad81fe81593f3a7eb200c0",
+   "t": 3410,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/exposure-common.toml",
+   "s": "9e75f66f3efcf0366813f8824ab92a043a2a47af",
+   "t": 2369,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ezvcsurvival/entities_voices.json",
+   "s": "81086c37fd9721ff8a8b22b23616e5e3b9864796",
+   "t": 23802,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ezvcsurvival/generalsounds.json",
+   "s": "1b562adb2a141afdd9f7fe55c6a21f782fe39697",
+   "t": 354567,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ezvcsurvival/gunfire.json",
+   "s": "38cbbddb458aac5682121eb1ed132498b5fd71a5",
+   "t": 19417,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ezvcsurvival/sounds.toml",
+   "s": "bc780668cef8fbba430f5fdbe01c9ef4686c4fb7",
+   "t": 1344,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ezvcsurvival/voices.toml",
+   "s": "052f781dbe0f6067d55c1c1564340cadbc741184",
+   "t": 2372,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/fabric/indigo-renderer.properties",
+   "s": "092d315b8d0017628eca4f7902dcb16dc86754a4",
+   "t": 2033,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/farmersdelight-client.toml",
+   "s": "0837b7da65d2d2b5fe8430ecddae8a97379d8c55",
+   "t": 478,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/farmersdelight-common.toml",
+   "s": "5f3a0af48b61c6b2935284df7282d6a32fad7414",
+   "t": 3930,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ferritecore-mixin.toml",
+   "s": "bada32b53873ce4121ffefb82ca804c94aef2e0b",
+   "t": 1516,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/flywheel-client.toml",
+   "s": "639d5e69ea5cb1da413f82aec2484e390cb5c57c",
+   "t": 623,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/gravestone-client.toml",
+   "s": "ddc101ce6f1f93f76645afb9cbe25f0469289130",
+   "t": 217,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/gravitychanger.json",
+   "s": "e46d450a5ceab856ccf4f180ecd04c1cdedaacc0",
+   "t": 287,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/historystages/global/_exampleStage.json",
+   "s": "142bdbfda87e51db6c52e91c828ef78bf6541f3c",
+   "t": 765,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/historystages/settings/gameplay.toml",
+   "s": "1d1c7b5c9f7c38beb93c495314f16cef35ab1363",
+   "t": 12251,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/historystages/settings/graph.toml",
+   "s": "82792344aa1ae360818af7190cf798784e467c47",
+   "t": 14526,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/historystages/settings/visual.toml",
+   "s": "9008b12a28612aee12f0645175f744bfdd0c0d26",
+   "t": 14340,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/immediatelyfast.json",
+   "s": "adcb21b0ad5f7f1c124517ff64fc701a737e4ea1",
+   "t": 1060,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/inventoryprofilesnext/inventoryprofiles.json",
+   "s": "a78b5e83305cef8bf64cda280b2aa1406593f71c",
+   "t": 229,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/irons_spellbooks-client.toml",
+   "s": "fbc4025b01acdd3bf4fd31d0844cb9bb8bbb4991",
+   "t": 3575,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/irons_spellbooks_spell_config/global_config.json",
+   "s": "3fd1649e33039ce955191888a01c0742aa31a0f9",
+   "t": 257,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt",
+   "s": "eab2a282c2af116c5bd995dfa16c0346df041a19",
+   "t": 683,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/itemcollector.json",
+   "s": "78c66a426f68c70fe30f2b3ff8d50208b44a08ef",
+   "t": 95,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/jade/hide-blocks.json",
+   "s": "8b3297cc5db5ed84dd48d2905fb21ee3063e0e25",
+   "t": 191,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jade/hide-entities.json",
+   "s": "548656ff89ad489730a4b5fdf071a6e98fcd5033",
+   "t": 325,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jade/jade.json",
+   "s": "2fb491dec13b7ad7d2f47f6b4a5a177efb31031c",
+   "t": 974,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jade/plugins.json",
+   "s": "47798d1180181fb2ebb6ad44021412aaf6e32db9",
+   "t": 2442,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jade/sort-order.json",
+   "s": "45352149fd390af73adec4d92f87b99a8023b92e",
+   "t": 2171,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/blacklist.json",
+   "s": "7a9c83de081216d9061bffda2d30114104ef6ee3",
+   "t": 19,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/ingredient-list-mod-sort-order.ini",
+   "s": "89fb37f7fd3954889fa48dc404723837179fc742",
+   "t": 590,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/ingredient-list-type-sort-order.ini",
+   "s": "f43d22336a3962aa4e04d817a7f3081b86f15ac4",
+   "t": 240,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/jei-client.ini",
+   "s": "eb958e2e22e54a58700abe3fc4f860fcd247b844",
+   "t": 12984,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/jei-colors.ini",
+   "s": "46f80e4857aa8f8d9b0928e107c4391d54b3b313",
+   "t": 1362,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/jei-debug.ini",
+   "s": "e76a74cd66991a5a40b0a3cd7f1dfad000ff726c",
+   "t": 939,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/jei-mod-id-format.ini",
+   "s": "2cd7853bd68950b2d61a80dd549ed65be0e0f6cb",
+   "t": 489,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/jei/recipe-category-sort-order.ini",
+   "s": "f78535abc519444d369180bac6dfdb63530c7bf1",
+   "t": 2762,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/lexiconfig.toml",
+   "s": "4a9df1adf6f79740b25056226009916bb2250506",
+   "t": 131,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/localizedchat-common.toml",
+   "s": "8a3ab33bffb1eee9fd449e7984960cbfbdf675bc",
+   "t": 1630,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/lootr-client.toml",
+   "s": "ff7253d7fc45796726ffaca7ee41af83e2227b8f",
+   "t": 243,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/lootr-common.toml",
+   "s": "319db60e75cfabc3d76bcfadd15bd897f3c5532a",
+   "t": 6610,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/modernfix-common.toml",
+   "s": "046452d3af87f5c1fd5de5650e3d1b73c930fd92",
+   "t": 107,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/modernfix-mixins.properties",
+   "s": "3e2070a7bb4744c81cd078933c9c745d76fd6ae2",
+   "t": 6643,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/modonomicon-client.toml",
+   "s": "89999d3cece2d678ae65e3aa055815b97d19339a",
+   "t": 567,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/movingelevators-common.toml",
+   "s": "f0df7f7ff9972b874c4bb40ec72579bcec345888",
+   "t": 595,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/not_enough_glyphs/glyph_plow.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/not_enough_glyphs/glyph_propagate_plane.toml",
+   "s": "f43c527a9c754d1a66165f6643dda6c2b7928f0e",
+   "t": 919,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/not_enough_glyphs/glyph_trail.toml",
+   "s": "a7d76728be9e9a1aff6dbf9ea62fb07ce3fbc3f8",
+   "t": 734,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/occultism-client.toml",
+   "s": "dcd3b376ee17c96741f59053d03ab69b63982c9d",
+   "t": 2350,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/origins-common.toml",
+   "s": "564daa914483623b04ea70b05d5937a42b48fe6e",
+   "t": 7163,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/origins_classes-client.toml",
+   "s": "cc332c485360148926e2c96767b033d90f44117c",
+   "t": 59,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/pehkui-client.toml",
+   "s": "50ccb3af7b7fc2103f3f34de24a7c0564fc8a997",
+   "t": 138,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/pehkui-common.toml",
+   "s": "93bc0d647e6a046fe43ce2310a39dcce456f8ee7",
+   "t": 407,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/polymorph-integrations.toml",
+   "s": "d55bad6049b27267217efb2e12c1f4ac0058f35b",
+   "t": 333,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/ponder-client.toml",
+   "s": "0b19ea00344a54de06114aa1a0f1d4bec95782d1",
+   "t": 619,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/angeling/category.json",
+   "s": "7f9500c366735db69da481c21c758b18d5eab354",
+   "t": 355,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/angeling/connections.json",
+   "s": "99b7a953bd07aead1a98d804e8072b60d49fbdcc",
+   "t": 17078,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/angeling/definitions.json",
+   "s": "37436970dd3af666121f1ffe0772b138beb4732c",
+   "t": 53518,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/angeling/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/angeling/skills.json",
+   "s": "f5cf8fe8a23000719915f2eba7e1ed7c7300b9f8",
+   "t": 11358,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/arachnid/category.json",
+   "s": "d8b0f42630eaa05b8e2199415adb0f4b091cc2e4",
+   "t": 340,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/arachnid/connections.json",
+   "s": "8adf4f1be357b17f38d3bc4a56a565ac642eae04",
+   "t": 14608,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/arachnid/definitions.json",
+   "s": "75ec2fcd0c53c31310aa31d284ed9e392ca406bb",
+   "t": 55923,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/arachnid/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/arachnid/skills.json",
+   "s": "355f86283a78a6bf11e4cbe3cabff404e33d8335",
+   "t": 10042,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/avian/category.json",
+   "s": "bcc527f7f31fdccaf3ba97591db8c53f850c50b6",
+   "t": 354,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/avian/connections.json",
+   "s": "6c9db1dbd1c8c286cbb712e1ac5af541b2104e29",
+   "t": 15902,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/avian/definitions.json",
+   "s": "b499c312c7d709daea6ed4382b180573995076f0",
+   "t": 58414,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/avian/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/avian/skills.json",
+   "s": "1bee9541b43462baf05e99a8cd8753de9a225091",
+   "t": 10447,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/blazeborn/category.json",
+   "s": "f47303b1f372253daa75f699adff391b34224490",
+   "t": 356,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/blazeborn/connections.json",
+   "s": "d53d520ef94933dea859022230400eebe0d14c2d",
+   "t": 17470,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/blazeborn/definitions.json",
+   "s": "9a5896065bffc1fe72feab1dcd4ef16ec753b189",
+   "t": 56913,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/blazeborn/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/blazeborn/skills.json",
+   "s": "e4d12f047f2a66027d7df77e7de75da33829623c",
+   "t": 11560,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/elytrian/category.json",
+   "s": "8a14b3353fe720fcdcd46a655f2accef79f8b92e",
+   "t": 345,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/elytrian/connections.json",
+   "s": "3943c5a860c71cb0460c860513223199be16fb12",
+   "t": 17078,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/elytrian/definitions.json",
+   "s": "e51d3109a8aa2e440b55672e2386cc161ca868ca",
+   "t": 55037,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/elytrian/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/elytrian/skills.json",
+   "s": "754e2ad3c3d89e87d67affa2b1f1e59ceaeaa3c7",
+   "t": 11358,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/enderian/category.json",
+   "s": "a5a1d0442630db421ce068f88f8f391fd2a9e464",
+   "t": 349,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/enderian/connections.json",
+   "s": "7c571a004741727774e4696950819cd4a277db68",
+   "t": 17078,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/enderian/definitions.json",
+   "s": "4cac447b0f679fed1d97562411aae323e0c6b89e",
+   "t": 55924,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/enderian/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/enderian/skills.json",
+   "s": "54d851a0adecfe45f006934da3216438d0fc5e3f",
+   "t": 11358,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/feline/category.json",
+   "s": "6e039d15aaceceed3c6fa8785a147cecc6aece42",
+   "t": 355,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/feline/connections.json",
+   "s": "45159704f102c5c76a85b5e76b1f4e6236b390c3",
+   "t": 16294,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/feline/definitions.json",
+   "s": "443b6e76bf75f63cde644577a00b93b647736d2e",
+   "t": 55524,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/feline/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/feline/skills.json",
+   "s": "1d829ee5b7d9eb6e0eafbc6835ddf0c8fffce037",
+   "t": 10954,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/merling/category.json",
+   "s": "b673ce3d85887dee9a97863cfa69b92b2439e5c0",
+   "t": 361,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/merling/connections.json",
+   "s": "4a5fbb46275010dd8ab36ebf45d9baf8da8706c5",
+   "t": 16686,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/merling/definitions.json",
+   "s": "4f80665343001d23c3f05ad32702423e5cd69d98",
+   "t": 55834,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/merling/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/merling/skills.json",
+   "s": "4153d6d614277310b715efc6830fbb0676e77c4d",
+   "t": 11156,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/phantom/category.json",
+   "s": "0fca23732c1d88779770e2d5a4e741e77091dcca",
+   "t": 345,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/phantom/connections.json",
+   "s": "1c92545edaea3fd5857345379ce321408c9da87b",
+   "t": 16862,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/phantom/definitions.json",
+   "s": "ba4ad935109f493b8a6ce0939c62dfeda1b85c04",
+   "t": 57383,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/phantom/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/phantom/skills.json",
+   "s": "948ef05d7423f8e2c5216bfb25c3947a02e6089c",
+   "t": 11244,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/shulk/category.json",
+   "s": "85fe493dcdc5c5c0a23828c44cce23e747df40e6",
+   "t": 355,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/shulk/connections.json",
+   "s": "bcd2551d6d50abb950c6f3a9bfdd9e2f774507ac",
+   "t": 15902,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/shulk/definitions.json",
+   "s": "0dad7ea192f46d7105e01fc852a44cc6a77ba84b",
+   "t": 55056,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/shulk/experience.json",
+   "s": "7522293cf17fa55faece2aaf076e4f2c2e60e709",
+   "t": 1441,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/categories/shulk/skills.json",
+   "s": "3af9f006f0378045626b653385e1ad0f85630ad3",
+   "t": 10752,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/puffish_skills/config.json",
+   "s": "46acfbf1c9da715a9f167d0da0227290e33266d2",
+   "t": 231,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/refinedstorage-client.toml",
+   "s": "ec730f7a342e27417c0a6149ac6738baa64057ec",
+   "t": 831,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/rightclickharvest.json5",
+   "s": "803dc786a30a123759cd83d2e8f38d74f947c674",
+   "t": 609,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/securitycraft-client.toml",
+   "s": "e34f7e926fc6ffcaf55590a73afc9589d719e8f9",
+   "t": 1951,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/sidebar_buttons.json",
+   "s": "3f545ec683be213b684475b39393a01d1faadbcb",
+   "t": 192,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/simpleradio-client.toml",
+   "s": "878ef6e8692026b65f76a503f258378ee8d4a4ed",
+   "t": 1510,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/simpleradio-server.toml",
+   "s": "baabe92fe0ff6062e1c8c644f1d2533ad24d814e",
+   "t": 12317,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/skinlayers.json",
+   "s": "9552e0366319f47881639dbcb36713bbfad98a58",
+   "t": 497,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/smoothchunk.json",
+   "s": "c9a641c3cbeaff2db78da59a2b0bf5af6c45ce6d",
+   "t": 610,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/sophisticatedbackpacks-common.toml",
+   "s": "300cb0348cbb41fb48bab6849802495881fc9b93",
+   "t": 122,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/sophisticatedcore-client.toml",
+   "s": "235f9d3d77f6fa349bd2381f78e231103e8a54c6",
+   "t": 478,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/sophisticatedcore-common.toml",
+   "s": "835518ba365d14c46c6a70f857cca383af904008",
+   "t": 3949,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing-client.toml",
+   "s": "248c9b8a62d4279e8e6acb3b22645a7ab0af64dd",
+   "t": 5127,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing-common.toml",
+   "s": "2b745dc102e0c783411963151330e17fed390637",
+   "t": 39192,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/.seeded_defaults",
+   "s": "d02abb24cdeeb2b6a55e21baabb683f5c1e42cbb",
+   "t": 145,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/GUIDE.md",
+   "s": "0ee1fbc2a9972ef4aa67ae07f124640a541676d1",
+   "t": 11563,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/README.md",
+   "s": "d36fbb10f82d2ac825fa90d70a0dc832ad09898a",
+   "t": 2491,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/examples/example.json",
+   "s": "1a93fac0e0c0ada42bf1c1d3e82472cb993f566b",
+   "t": 245,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/fallen_logs.json",
+   "s": "3e2bfaaf317ab43faea5785e8e4ba5b74a34c41d",
+   "t": 281,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/fallen_tree_jungle.json",
+   "s": "507d92fe331bb56d57a7fa2e82e71bba1536c26e",
+   "t": 214,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/fallen_tree_savanna.json",
+   "s": "f700d94807b1bb362eb03116a928cd2404e4ca77",
+   "t": 192,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/pale_driftwood_beach.json",
+   "s": "a6d5d80f8390ec0a1fc9f71fe0d644a172586248",
+   "t": 258,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/pale_driftwood_dry.json",
+   "s": "66de9f5e4eb8a479ffc7f6b637fe29163c2c7609",
+   "t": 443,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_features/taiga_fallen_logs.json",
+   "s": "53e4a6b94cd214ecc0d7980a40387904355162d9",
+   "t": 238,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/GUIDE.md",
+   "s": "0ee1fbc2a9972ef4aa67ae07f124640a541676d1",
+   "t": 11563,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/README.md",
+   "s": "661c2bf0a760add8a8ef7bb042de7c20b6c27357",
+   "t": 3119,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/badlands.json",
+   "s": "983916513871f4228fb3587fcff91ed2f1b99c52",
+   "t": 192,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/beach.json",
+   "s": "3664b92fb0f465f15c6a2e64b36fa379db935bc7",
+   "t": 272,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/cherry_grove.json",
+   "s": "e83a160420bca7ff7a1df33b90134d0425c9ddfb",
+   "t": 217,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/climate_dry.json",
+   "s": "bd35a570cdfd7319b82d8bc14c311404a5aa9b29",
+   "t": 366,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/climate_sandy.json",
+   "s": "b54f1f2aed3a942f146bc56a83a3da84f05bb126",
+   "t": 265,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/climate_snowy.json",
+   "s": "ee5509173c9416581aceb0babb1fdbf503b77fa9",
+   "t": 297,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/climate_wet.json",
+   "s": "1c7ea34df0178230b0131fd4b90ef7780438c275",
+   "t": 228,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/dark_forest.json",
+   "s": "749cf3e002cd7cd9127881ef4a3919cd4007bc60",
+   "t": 209,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/deciduous.json",
+   "s": "0f00c41c47e085f54b8d82e7809c26716920b757",
+   "t": 370,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/default.json",
+   "s": "0a8531827497371fae17c452cb3bf50519404fae",
+   "t": 257,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/desert.json",
+   "s": "794d6681a8293bb2b565d0c274643326a9f29a9e",
+   "t": 254,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/forest.json",
+   "s": "3b4f3cdcffa56aa90abe9f5209ce638b233ea8fe",
+   "t": 369,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/frozen_river.json",
+   "s": "10f86326c9929996feb5318a7dac79e1ddffdb7b",
+   "t": 189,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/jungle.json",
+   "s": "ec043478f5e7a83e7e8f8ce691501c0d470a83d1",
+   "t": 266,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/mangrove_swamp.json",
+   "s": "5d8d5f5049c4d3656929568853499a97532c2561",
+   "t": 275,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/meadow.json",
+   "s": "93d3b660b4496bcf63b3f43c3e49fe884289f42a",
+   "t": 298,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/mushroom_fields.json",
+   "s": "4215641f52809528cdaeba570f9a5a116f44dbfa",
+   "t": 155,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean.json",
+   "s": "a7b80397a1eb7432212b252190b192daa1af786f",
+   "t": 238,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean_c.json",
+   "s": "c6c5f4bd417f89643d0e4e648996d37483fc912d",
+   "t": 234,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean_cold.json",
+   "s": "66558a317162b1dc908970fcfe1ec2e560f96f69",
+   "t": 274,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean_deep.json",
+   "s": "43fae57428a2f560559f347b8da56dda6596045f",
+   "t": 245,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean_frozen.json",
+   "s": "09a7476b6cf83f66cf1deddee62f640f175eea22",
+   "t": 278,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/ocean_warm.json",
+   "s": "ff6cc9c98d664716466ce5f6bdfdfda0a05f3177",
+   "t": 304,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/plains.json",
+   "s": "2a82ebc67b9ce44bb7a2d8bd28cc0900088669a5",
+   "t": 384,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/plains_c.json",
+   "s": "98ca3c05f822ff87ce0ff48ba817fd0f5f583c99",
+   "t": 437,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/river.json",
+   "s": "8ca524416e0584fc2dc5202b51ef27975e9d8ab7",
+   "t": 342,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/river_c.json",
+   "s": "5ae1d4ee1035f20b203875d62015ad854a447488",
+   "t": 289,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/savanna.json",
+   "s": "a5c5a5515e92d20642d4dfd934b16bbaac9f287e",
+   "t": 303,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/snowy.json",
+   "s": "15902e0af2d6c812279453cd0eba45ef3db88086",
+   "t": 386,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/snowy_beach.json",
+   "s": "6bd66f851d81922182ba5b44c1ff3e40212f0463",
+   "t": 232,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/stony_peaks.json",
+   "s": "b51640157167d209e823caccf8d8840b7a8ac33e",
+   "t": 229,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/stony_shore.json",
+   "s": "88b191a9dacb68e7b417f7c6f4e06c36721db1f6",
+   "t": 186,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/swamp.json",
+   "s": "16c0de5553b386cc7df1967cba78837e75d63448",
+   "t": 266,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/taiga.json",
+   "s": "c511c1149d9b44b8a2d225bfb916cfc8952d78d9",
+   "t": 404,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/taiga_c.json",
+   "s": "0b7fd019cb5750f5ae98afd217dcf55db34c50c8",
+   "t": 428,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/streamsreflowing/bank_styles/examples/windswept.json",
+   "s": "e525134cb953448b2950c73770facf8b2d345aa5",
+   "t": 286,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/sway.json",
+   "s": "1c5e7fe6e4aa27853091793ca3b302de14bf8e8c",
+   "t": 89,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_amplify_three.toml",
+   "s": "1223c797ddc0468c124d13ff7f65d3d13c3a9f68",
+   "t": 326,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_amplify_two.toml",
+   "s": "0eba5e62817c6f10f8a19c693af0df9e25542753",
+   "t": 325,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_chaining.toml",
+   "s": "7c8c2851200645a4c9bec792ae8d4d773bf20aa5",
+   "t": 1638,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_animal.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_block.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_entity.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_is_baby.toml",
+   "s": "b89e4c873685df60560ef7f16c6e0b90ee4bf169",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_is_mature.toml",
+   "s": "b89e4c873685df60560ef7f16c6e0b90ee4bf169",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_item.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_living.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_living_not_monster.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_living_not_player.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_monster.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_filter_player.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_lay_on_hands.toml",
+   "s": "7fbf710b71d0f6cabec419bcca42df1055a53d0c",
+   "t": 652,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_ray.toml",
+   "s": "8961d2b18d7ac06e9f7a4261970beae1b1919f6f",
+   "t": 834,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/toomanyglyphs/glyph_reverse_direction.toml",
+   "s": "872f8094776f84e9dc9cacdf186852d0fbf78a6c",
+   "t": 786,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/transition.json",
+   "s": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+   "t": 97,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/trashslot-common.toml",
+   "s": "91ff5f5508cbe930d5a3a6ee40f5e97f7d38bbd4",
+   "t": 754,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/trender.json",
+   "s": "8b2dd1fd2ca9c7dc83354cd2c649c486864cea76",
+   "t": 44,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/unionlib-client.toml",
+   "s": "e39db753ffbc678edca3cd8c0e59fa47d4bd20d4",
+   "t": 1689,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/unionlib-common.toml",
+   "s": "4a543d97189678853fdc209038588798876d45b5",
+   "t": 538,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/unionlib-server.toml",
+   "s": "8319fb7bf7abe4df622a4e3fd30823c00ac10cd5",
+   "t": 548,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "config/voicechat-client.toml",
+   "s": "6a87c562a167f9b5faf95bf1f446422f887ff96a",
+   "t": 94,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "config/waystones-common.toml",
+   "s": "f446d680ddd2f49bbe1eba9c49eddb36f499d422",
+   "t": 6956,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "defaultconfigs/ftblibrary/ftblibrary-client.snbt",
+   "s": "991fe2ed7f037250d4de9696cbccb4e6facb4753",
+   "t": 157,
+   "m": "uma",
+   "zip": 1
+  },
+  {
+   "p": "defaultconfigs/ftbquests/client-config.snbt",
+   "s": "22257982f6e6895b2844e42574414ff2e36840c0",
+   "t": 163,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/avaritia/lang/en_us.json",
+   "s": "883e1cbad8dff68f4dc3655588728cb669e5883e",
+   "t": 820,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/avaritia/lang/pt_br.json",
+   "s": "883e1cbad8dff68f4dc3655588728cb669e5883e",
+   "t": 820,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/kubejs/textures/block/example_block.png",
+   "s": "87f5ec8c26493050fc83543af8d33f2d28a98766",
+   "t": 247,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/kubejs/textures/item/example_item.png",
+   "s": "d9912cb709ad496b10f19f8b2c66d1e419eb760c",
+   "t": 372,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/minecraft/textures/environment/clouds.png",
+   "s": "837a0d263eb64d9b60ffffcd93fe5669f8a50a03",
+   "t": 334,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/origins-classes/lang/en_us.json",
+   "s": "a6e58d02fade84743627a87639b1ee823f2abee8",
+   "t": 419,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/origins-classes/lang/pt_br.json",
+   "s": "2f5b63fe8d20f58173c005a4d410c689ef7ef846",
+   "t": 426,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/origins/lang/en_us.json",
+   "s": "e53835505b1589059483e7704138224ce02426da",
+   "t": 6299,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/assets/origins/lang/pt_br.json",
+   "s": "faee5dcc6e9aef8cf02f62e72eba820d31a8ee7e",
+   "t": 8864,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/client_scripts/avian_hummingbird_client.js",
+   "s": "fd4e9b721d683d4b01ba37beece2952c85f26b7a",
+   "t": 2285,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/config/client.properties",
+   "s": "d122ee379515f34ac27fa2773eebabb97e0f5b2b",
+   "t": 375,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "kubejs/config/common.properties",
+   "s": "aaa3bb139641266ba549a45378cb1880bdd36868",
+   "t": 342,
+   "m": "mudou",
+   "zip": 1
+  },
+  {
+   "p": "mods/AdminNarkevitz-0.17.6.jar",
+   "s": "cb886f57d7914f8d7ec0d86bc9f77d6bca36baab",
+   "t": 1259458,
+   "m": "sempre",
+   "git": [
+    "arquivos/cb886f57d7914f8d7ec0d86bc9f77d6bca36baab.jar"
+   ]
+  },
+  {
+   "p": "mods/Antique Atlas-1.20.1-8.0.1-Forge.jar",
+   "s": "fc79832311c4d9df50e356d512abf01e8a2b58c4",
+   "t": 1490594,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6849/138/Antique%20Atlas-1.20.1-8.0.1-Forge.jar"
+  },
+  {
+   "p": "mods/AvaritiaNeo-1.20.1-1.1.6.jar",
+   "s": "ea062dd93d7d17b896a4e860c2807bf1216184f8",
+   "t": 1020346,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8442/251/AvaritiaNeo-1.20.1-1.1.6.jar"
+  },
+  {
+   "p": "mods/Bookshelf-Forge-1.20.1-20.2.15.jar",
+   "s": "9df4908f606c6dc62a358b3e04e3fdedba59a12c",
+   "t": 343925,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7612/389/Bookshelf-Forge-1.20.1-20.2.15.jar"
+  },
+  {
+   "p": "mods/BossesNarkevitz-0.9.15.jar",
+   "s": "b3fe560088ed07bc761a7c1e8e972cc2baa859b9",
+   "t": 12353661,
+   "m": "sempre",
+   "git": [
+    "arquivos/b3fe560088ed07bc761a7c1e8e972cc2baa859b9.jar"
+   ]
+  },
+  {
+   "p": "mods/BrandonsCore-1.20.1-3.2.1.302-universal.jar",
+   "s": "1378ba5f84267c18f945c52d787ac86e40d6c241",
+   "t": 1358270,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5422/13/BrandonsCore-1.20.1-3.2.1.302-universal.jar"
+  },
+  {
+   "p": "mods/BuildersDelight-1.20.1-v.1.3.jar",
+   "s": "ad9053d0711da8157f6dbe2cc7083f17fe7aa831",
+   "t": 4580734,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5221/557/BuildersDelight-1.20.1-v.1.3.jar"
+  },
+  {
+   "p": "mods/Clumps-forge-1.20.1-12.0.0.4.jar",
+   "s": "97cc669f68dbe812cb77cc3631339334fc28b877",
+   "t": 20299,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5278/538/Clumps-forge-1.20.1-12.0.0.4.jar"
+  },
+  {
+   "p": "mods/CodeChickenLib-1.20.1-4.4.0.528-universal.jar",
+   "s": "66c614b047414e3cfcd69ff7f001b7033c5813c6",
+   "t": 1473536,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8491/810/CodeChickenLib-1.20.1-4.4.0.528-universal.jar"
+  },
+  {
+   "p": "mods/Connector-1.0.0-beta.49+1.20.1.jar",
+   "s": "328ed70459bbae96e8f9cf4d90d7a4169decaf1d",
+   "t": 5046108,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8367/974/Connector-1.0.0-beta.49%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/ConnectorExtras-1.11.2+1.20.1.jar",
+   "s": "9336db4e6ce458bccf7724c039f0371e822397ae",
+   "t": 182464,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5490/637/ConnectorExtras-1.11.2%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/CreateLazyTick-2.7.33-6.0.x-forge-1.20.1.jar",
+   "s": "806859edfcab8015c88eeb107f2be25259c6b6ae",
+   "t": 458876,
+   "m": "sempre",
+   "git": [
+    "arquivos/806859edfcab8015c88eeb107f2be25259c6b6ae.jar"
+   ]
+  },
+  {
+   "p": "mods/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar",
+   "s": "8abd0ee849f9654ec91d3ecbd115e2c296f08c73",
+   "t": 5934411,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6793/843/Draconic-Evolution-1.20.1-3.1.2.621-universal.jar"
+  },
+  {
+   "p": "mods/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar",
+   "s": "0328a8350cf0a6d1c44265367a077649088b354b",
+   "t": 66883,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7612/607/EnchantmentDescriptions-Forge-1.20.1-17.1.21.jar"
+  },
+  {
+   "p": "mods/EstruturasNarkevitz-0.1.0.jar",
+   "s": "fb7be9a6f80945de1987103cb1526def2d12e95c",
+   "t": 270387,
+   "m": "sempre",
+   "git": [
+    "arquivos/fb7be9a6f80945de1987103cb1526def2d12e95c.jar"
+   ]
+  },
+  {
+   "p": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+   "s": "26f615fd35f652021f5b0f1cba68afa7d578fe15",
+   "t": 3311051,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8765/179/FarmersDelight-1.20.1-1.3.4.jar"
+  },
+  {
+   "p": "mods/FastLeafDecay-32.jar",
+   "s": "4a76af4ca71dd9939d3c21206792c0d5f75b93a7",
+   "t": 9835,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5375/681/FastLeafDecay-32.jar"
+  },
+  {
+   "p": "mods/ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+   "s": "9eacd407b7dea636d375dc47335d92f616484ea2",
+   "t": 532063,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8348/481/ImmediatelyFast-Forge-1.5.5%2b1.20.4.jar"
+  },
+  {
+   "p": "mods/InventoryProfilesNext-forge-1.20-1.10.20.jar",
+   "s": "979e74fa10b24a7d7c4d9aeb5824b80f4f9235cf",
+   "t": 1457354,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7565/992/InventoryProfilesNext-forge-1.20-1.10.20.jar"
+  },
+  {
+   "p": "mods/Jade-1.20.1-Forge-11.13.3.jar",
+   "s": "d08e64e66521d69e083c8525f1fc507f1c202384",
+   "t": 553487,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8479/276/Jade-1.20.1-Forge-11.13.3.jar"
+  },
+  {
+   "p": "mods/LocalizedChat-forge-1.20.1-5.1.3.jar",
+   "s": "4b7be0537e42b4bcd1126c82e4fb539c9ce7464a",
+   "t": 23894,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6461/35/LocalizedChat-forge-1.20.1-5.1.3.jar"
+  },
+  {
+   "p": "mods/Mekanism-1.20.1-10.4.16.80.jar",
+   "s": "b7f12ae710888b01746507a0aa8cb375f5897158",
+   "t": 12558456,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6552/911/Mekanism-1.20.1-10.4.16.80.jar"
+  },
+  {
+   "p": "mods/MekanismGenerators-1.20.1-10.4.16.80.jar",
+   "s": "53fa707fd204ca1dd099a08995c2197145ff9a36",
+   "t": 1054586,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6552/914/MekanismGenerators-1.20.1-10.4.16.80.jar"
+  },
+  {
+   "p": "mods/MercadoNarkevitz-0.1.2.jar",
+   "s": "674d3a28047f9f634ab720a155494a356aceeab9",
+   "t": 4242680,
+   "m": "sempre",
+   "git": [
+    "arquivos/674d3a28047f9f634ab720a155494a356aceeab9.jar"
+   ]
+  },
+  {
+   "p": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "s": "d751153e722a4e014691c83f39f5b07c6ec5333c",
+   "t": 76237,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5338/457/MouseTweaks-forge-mc1.20.1-2.25.1.jar"
+  },
+  {
+   "p": "mods/MuralNarkevitz-0.1.3.jar",
+   "s": "c0e29facb5cc6fafecd7daf7929721370227a910",
+   "t": 10189364,
+   "m": "sempre",
+   "git": [
+    "arquivos/c0e29facb5cc6fafecd7daf7929721370227a910.jar"
+   ]
+  },
+  {
+   "p": "mods/NoChatReports-FORGE-1.20.1-v2.2.3.jar",
+   "s": "fa524b8f5475aef5d09b2787e553c903e4e3fe94",
+   "t": 271630,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8675/977/NoChatReports-FORGE-1.20.1-v2.2.3.jar"
+  },
+  {
+   "p": "mods/Pehkui-3.8.2+1.20.1-forge.jar",
+   "s": "4bc816efdd8e5e2a97423313674401351710e403",
+   "t": 671605,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5393/101/Pehkui-3.8.2%2b1.20.1-forge.jar"
+  },
+  {
+   "p": "mods/ProjectE-1.20.1-PE1.0.1.jar",
+   "s": "affd130b8a77e60dd7d7f7f3621d0182d82d13e1",
+   "t": 2257347,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4901/949/ProjectE-1.20.1-PE1.0.1.jar"
+  },
+  {
+   "p": "mods/RacasNarkevitz-0.33.13.jar",
+   "s": "6bbde2b4a10510ccd2302b2d1c332d6c781d283b",
+   "t": 57009994,
+   "m": "sempre",
+   "git": [
+    "arquivos/6bbde2b4a10510ccd2302b2d1c332d6c781d283b.jar.01",
+    "arquivos/6bbde2b4a10510ccd2302b2d1c332d6c781d283b.jar.02"
+   ]
+  },
+  {
+   "p": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
+   "s": "d278b6ca36075c4d097677345a25751f9aeed3c1",
+   "t": 362338,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar"
+  },
+  {
+   "p": "mods/TimesNarkevitz-0.2.4.jar",
+   "s": "e6b65961e4863fd11193591ddbf81ebe931cf084",
+   "t": 123439,
+   "m": "sempre",
+   "git": [
+    "arquivos/e6b65961e4863fd11193591ddbf81ebe931cf084.jar"
+   ]
+  },
+  {
+   "p": "mods/UnionLib-1.20.1-12.0.18-Forge-all.jar",
+   "s": "94b64ac752fb1ecb4c96b05532d7ddf033524748",
+   "t": 1053837,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6813/331/UnionLib-1.20.1-12.0.18-Forge-all.jar"
+  },
+  {
+   "p": "mods/Voiceless Survival-forge-1.20.1-2.1.2.jar",
+   "s": "3801391a186c69e0a4061acc36b5123d4bf46def",
+   "t": 184213,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8784/351/Voiceless%20Survival-forge-1.20.1-2.1.2.jar"
+  },
+  {
+   "p": "mods/[1.20.1] SecurityCraft v1.10.2.1.jar",
+   "s": "6184ca6af68a0a4e8ca4dd28a542b5d1a6c2e3ab",
+   "t": 4995865,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8336/490/%5b1.20.1%5d%20SecurityCraft%20v1.10.2.1.jar"
+  },
+  {
+   "p": "mods/ad_astra-forge-1.20.1-1.15.20.jar",
+   "s": "537ac3e358a97efd7b03648a9bfd7b11f1ae7ff7",
+   "t": 7508861,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6262/32/ad_astra-forge-1.20.1-1.15.20.jar"
+  },
+  {
+   "p": "mods/appleskin-forge-mc1.20.1-2.5.1.jar",
+   "s": "81919356f84eab14258db98924b66c3c38e372b1",
+   "t": 47428,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4770/828/appleskin-forge-mc1.20.1-2.5.1.jar"
+  },
+  {
+   "p": "mods/architectury-9.2.14-forge.jar",
+   "s": "a52918a500ff421180a1cbd1a0cabee712134ec4",
+   "t": 580602,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5137/938/architectury-9.2.14-forge.jar"
+  },
+  {
+   "p": "mods/armourersworkshop-forge-1.20.1-3.4.0-beta.3.jar",
+   "s": "6b1cd13fa1d54cf5b78fc987efad3fcbd10ba6ac",
+   "t": 6527569,
+   "m": "sempre",
+   "git": [
+    "arquivos/6b1cd13fa1d54cf5b78fc987efad3fcbd10ba6ac.jar"
+   ]
+  },
+  {
+   "p": "mods/ars_elemental-1.20.1-0.6.8.0.jar",
+   "s": "50b630b6d5ea259c83d736989605ceba32e10f4c",
+   "t": 1459126,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8399/870/ars_elemental-1.20.1-0.6.8.0.jar"
+  },
+  {
+   "p": "mods/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "s": "6c23a97d771ea7ad43bee9bd71d2f2a1f2084170",
+   "t": 12430237,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6688/854/ars_nouveau-1.20.1-4.12.7-all.jar"
+  },
+  {
+   "p": "mods/balm-forge-1.20.1-7.3.42.jar",
+   "s": "d22394596e9f845c0a9a6e45575dbfbfec6b25d9",
+   "t": 561670,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8545/415/balm-forge-1.20.1-7.3.42.jar"
+  },
+  {
+   "p": "mods/botarium-forge-1.20.1-2.3.4.jar",
+   "s": "a6928cb03b7c5f81900d3d3c8e8c8f6a89a51a5b",
+   "t": 157633,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5486/70/botarium-forge-1.20.1-2.3.4.jar"
+  },
+  {
+   "p": "mods/caelus-forge-3.2.0+1.20.1.jar",
+   "s": "fa834f140bf7dce7b67c29b46cb531f4309d3209",
+   "t": 40125,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5281/700/caelus-forge-3.2.0%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/camera-forge-1.20.1-1.0.20.jar",
+   "s": "299cc4fa41a12a247cc73024259247574bfa5d0e",
+   "t": 299726,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6480/231/camera-forge-1.20.1-1.0.20.jar"
+  },
+  {
+   "p": "mods/chat_heads-0.15.7-forge-1.20.jar",
+   "s": "80582e413216eb014d83252b05c731a4a151fe9b",
+   "t": 724902,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8642/487/chat_heads-0.15.7-forge-1.20.jar"
+  },
+  {
+   "p": "mods/cinematic_respawn-1.20.1-forge-1.3.0.jar",
+   "s": "35ee264611a654d3e63a56000b6057eadabbd59f",
+   "t": 26887,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8649/502/cinematic_respawn-1.20.1-forge-1.3.0.jar"
+  },
+  {
+   "p": "mods/cloth-config-11.1.136-forge.jar",
+   "s": "c65d07748acc57ceb45d53b3964368b84f34d54f",
+   "t": 1181413,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5729/105/cloth-config-11.1.136-forge.jar"
+  },
+  {
+   "p": "mods/collective-1.20.1-8.39.jar",
+   "s": "4622cf120fd3eb82972dc6634d6a5910d04e3c91",
+   "t": 745947,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8341/458/collective-1.20.1-8.39.jar"
+  },
+  {
+   "p": "mods/connectivity-1.20.1-7.6.jar",
+   "s": "ae69a0712c73411a2d804eec7abce271529e273d",
+   "t": 120598,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7366/161/connectivity-1.20.1-7.6.jar"
+  },
+  {
+   "p": "mods/corpse-forge-1.20.1-1.0.23.jar",
+   "s": "843b16ca88bc5c390bb22a2a84437e6bffdd43dd",
+   "t": 245644,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7018/272/corpse-forge-1.20.1-1.0.23.jar"
+  },
+  {
+   "p": "mods/create-1.20.1-6.0.8.jar",
+   "s": "b13d912b9247a38d66d11598c121442585a1c1e9",
+   "t": 19170905,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7178/761/create-1.20.1-6.0.8.jar"
+  },
+  {
+   "p": "mods/cupboard-1.20.1-4.1.jar",
+   "s": "cea6ff50c4eb566fec606ba337c1a94e1da6462d",
+   "t": 33114,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8746/423/cupboard-1.20.1-4.1.jar"
+  },
+  {
+   "p": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "s": "452175b95ad3db6ff58bb8968f6bf7a9d1e0f480",
+   "t": 398066,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6418/456/curios-forge-5.14.1%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/dd_mosaic_glass-1.0.2-forge-1.20.1.jar",
+   "s": "ea0e51af57228518365067912a78d8e16de38baf",
+   "t": 304582,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8631/671/dd_mosaic_glass-1.0.2-forge-1.20.1.jar"
+  },
+  {
+   "p": "mods/doubledoors-1.20.1-7.2.jar",
+   "s": "e97abe73c78be318584623a5e5b6e311e545da31",
+   "t": 54300,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7143/840/doubledoors-1.20.1-7.2.jar"
+  },
+  {
+   "p": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "s": "bb2fa8f3e493af16af9160d049f96c614a1faf2f",
+   "t": 1320675,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5681/725/embeddium-0.3.31%2bmc1.20.1.jar"
+  },
+  {
+   "p": "mods/entityculling-forge-1.10.5-mc1.20.1.jar",
+   "s": "b818f6d792b79f4ec116c89704e70292bd6f72b5",
+   "t": 1590221,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8287/86/entityculling-forge-1.10.5-mc1.20.1.jar"
+  },
+  {
+   "p": "mods/fabric-api-0.92.6+1.11.15+1.20.1.jar",
+   "s": "dbf2d4fcc80895e2c3d56d015a806c94fd3910d0",
+   "t": 3065815,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8641/553/fabric-api-0.92.6%2b1.11.15%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/ferritecore-6.0.1-forge.jar",
+   "s": "417fb6ce8f52abf40bd9d0390371790f9576f8ba",
+   "t": 123034,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4810/975/ferritecore-6.0.1-forge.jar"
+  },
+  {
+   "p": "mods/ftb-library-forge-2001.2.13.jar",
+   "s": "a5427d5ff07eb044144ed0b54308370d88bce17e",
+   "t": 780558,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar"
+  },
+  {
+   "p": "mods/ftb-quests-forge-2001.4.22.jar",
+   "s": "70f3bd771ab3b5921ce1ff5f14166fab694ca1aa",
+   "t": 1255469,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar"
+  },
+  {
+   "p": "mods/ftb-ranks-forge-2001.1.7.jar",
+   "s": "1ef101b4c5991cc239d9b56a95500e3b404228f7",
+   "t": 87362,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6522/73/ftb-ranks-forge-2001.1.7.jar"
+  },
+  {
+   "p": "mods/ftb-teams-forge-2001.3.2.jar",
+   "s": "c49023f5d471aa1ba7fc624d2565fe9e82b7117e",
+   "t": 252579,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar"
+  },
+  {
+   "p": "mods/ftbbackups2-forge-1.20-1.0.23.jar",
+   "s": "4b100de40338247a3fbf4d1fd1846257c5338189",
+   "t": 1954591,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4834/403/ftbbackups2-forge-1.20-1.0.23.jar"
+  },
+  {
+   "p": "mods/geckolib-forge-1.20.1-4.8.4.jar",
+   "s": "81982cc287f80ffabb2fd36d22cc95e4255c739d",
+   "t": 1038209,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8285/794/geckolib-forge-1.20.1-4.8.4.jar"
+  },
+  {
+   "p": "mods/gpumemleakfix-1.20.1-1.8.jar",
+   "s": "54301c2db5467e0f9f5c504887436f358335331f",
+   "t": 7997,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4884/976/gpumemleakfix-1.20.1-1.8.jar"
+  },
+  {
+   "p": "mods/gravitychanger-forge-1.20.1-2.jar",
+   "s": "f287cd8ef81c99ebb8f60ec1c3817b2bf3324ac3",
+   "t": 370898,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6478/254/gravitychanger-forge-1.20.1-2.jar"
+  },
+  {
+   "p": "mods/historystages-6.1.1-1.20.1.jar",
+   "s": "10cd7724193c48fa9011ce8cfe066c6b782109e1",
+   "t": 4183194,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/9371/919/historystages-6.1.1-1.20.1.jar"
+  },
+  {
+   "p": "mods/irons_lib-1.20.1-2.1.0.jar",
+   "s": "c2fa494d679ac912f8fb52ed6f832c1f3817401c",
+   "t": 428969,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8364/892/irons_lib-1.20.1-2.1.0.jar"
+  },
+  {
+   "p": "mods/irons_spellbooks-1.20.1-3.16.3.jar",
+   "s": "726345aa215756bd30b7cf8c338c9ae6bbc59799",
+   "t": 15570397,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8680/180/irons_spellbooks-1.20.1-3.16.3.jar"
+  },
+  {
+   "p": "mods/itemcollector-forge-1.20.1-1.0.0.jar",
+   "s": "ce3d371186a7d9b62dd3b05e467bf1affa6ecec9",
+   "t": 69678,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8417/248/itemcollector-forge-1.20.1-1.0.0.jar"
+  },
+  {
+   "p": "mods/jamlib-forge-1.3.6+1.20.1-patch.1.jar",
+   "s": "1d376bf7e9e516869fac7f58ec5ac1dd48830f0c",
+   "t": 191607,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8155/852/jamlib-forge-1.3.6%2b1.20.1-patch.1.jar"
+  },
+  {
+   "p": "mods/jei-1.20.1-forge-15.56.0.205.jar",
+   "s": "7f64b7f8fde7f001ef054dabe3618a8780ba2650",
+   "t": 1778129,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8778/11/jei-1.20.1-forge-15.56.0.205.jar"
+  },
+  {
+   "p": "mods/kotlinforforge-4.13.0-all.jar",
+   "s": "f751c96d858698ddf944cdf45badd0065ddf7e8d",
+   "t": 8131545,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/9695/363/kotlinforforge-4.13.0-all.jar"
+  },
+  {
+   "p": "mods/kubejs-forge-2001.6.5-build.26.jar",
+   "s": "8b0cc9797d4ed00fd2d1002d58960af8b32012ae",
+   "t": 1658792,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8020/595/kubejs-forge-2001.6.5-build.26.jar"
+  },
+  {
+   "p": "mods/lexiconfig-forge-1.4.21-epic.jar",
+   "s": "824b05b4977fe31092ed66fb9f0f4b5415c1a8ec",
+   "t": 67140,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8208/798/lexiconfig-forge-1.4.21-epic.jar"
+  },
+  {
+   "p": "mods/libIPN-forge-1.20-4.0.2.jar",
+   "s": "3e7c7fcdc037a6ae3d9146e718d87fc83f88f6d5",
+   "t": 693301,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5208/511/libIPN-forge-1.20-4.0.2.jar"
+  },
+  {
+   "p": "mods/lootjs-forge-1.20.1-2.13.1.jar",
+   "s": "804deb0bd34d69cad873170642b9d7e47fa0d6ad",
+   "t": 242267,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7551/186/lootjs-forge-1.20.1-2.13.1.jar"
+  },
+  {
+   "p": "mods/lootr-forge-1.20-0.7.35.94.jar",
+   "s": "1ec77a7df8adbf3290a296bf25b8f99f37a60020",
+   "t": 463485,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7263/76/lootr-forge-1.20-0.7.35.94.jar"
+  },
+  {
+   "p": "mods/mcw-furniture-3.4.1-mc1.20.1forge.jar",
+   "s": "c05189646bbde5c0d4486b93de0d707115f8445c",
+   "t": 2174615,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7255/630/mcw-furniture-3.4.1-mc1.20.1forge.jar"
+  },
+  {
+   "p": "mods/mob_grinding_utils-1.20.1-1.1.0.jar",
+   "s": "58991a3a94e1f982d0e558bed7b60226a097ae49",
+   "t": 1357176,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5131/447/mob_grinding_utils-1.20.1-1.1.0.jar"
+  },
+  {
+   "p": "mods/modernfix-forge-5.27.83+mc1.20.1.jar",
+   "s": "24109106b51846d387aa00c06d1445c35410c31c",
+   "t": 1003230,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8774/721/modernfix-forge-5.27.83%2bmc1.20.1.jar"
+  },
+  {
+   "p": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
+   "s": "bf2254dfd0d92345b7c7ed9082afb3e6b542ac2a",
+   "t": 2239688,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7446/143/modonomicon-1.20.1-forge-1.79.3.jar"
+  },
+  {
+   "p": "mods/movingelevators-1.4.12-forge-mc1.20.1.jar",
+   "s": "1f61ea052a37e6fe1e927f84c017523155ebd69c",
+   "t": 333266,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7600/461/movingelevators-1.4.12-forge-mc1.20.1.jar"
+  },
+  {
+   "p": "mods/netherportalfix-forge-1.20-13.0.1.jar",
+   "s": "b110e4590177475dcde70dd9dafd5257116ad9f8",
+   "t": 217831,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4939/735/netherportalfix-forge-1.20-13.0.1.jar"
+  },
+  {
+   "p": "mods/not_enough_glyphs-1.20.1-3.2.1.1.jar",
+   "s": "208bac55822f07c348c7848c57c867ec54aa02e5",
+   "t": 284404,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5609/146/not_enough_glyphs-1.20.1-3.2.1.1.jar"
+  },
+  {
+   "p": "mods/occultism-1.20.1-1.158.0.jar",
+   "s": "86e5a091b88add6ec3e7f37ee68ead0b2e162f8e",
+   "t": 3960907,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8194/681/occultism-1.20.1-1.158.0.jar"
+  },
+  {
+   "p": "mods/oculus-mc1.20.1-1.8.0.jar",
+   "s": "984f774e71790deaec674c7587bd24e0711871b2",
+   "t": 2851119,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6020/952/oculus-mc1.20.1-1.8.0.jar"
+  },
+  {
+   "p": "mods/pipez-forge-1.20.1-1.2.26.jar",
+   "s": "1c32e2fff406f1e8ee6b0689eca257f6bc28e4c7",
+   "t": 431615,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6945/379/pipez-forge-1.20.1-1.2.26.jar"
+  },
+  {
+   "p": "mods/player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+   "s": "16808f94a41d45d8e986b4e4ea6b02ba57fa058a",
+   "t": 181437,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4587/214/player-animation-lib-forge-1.0.2-rc1%2b1.20.jar"
+  },
+  {
+   "p": "mods/polylib-forge-2000.0.3-build.143.jar",
+   "s": "bf49919adc9e9109196762ff20030f823790e2db",
+   "t": 1343694,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5350/440/polylib-forge-2000.0.3-build.143.jar"
+  },
+  {
+   "p": "mods/polymorph-forge-0.49.10+1.20.1.jar",
+   "s": "e4afd6f512cc06311320357ed974cee586e031c3",
+   "t": 299601,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6450/982/polymorph-forge-0.49.10%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/redeco-1.14.1-forge-1.20.1.jar",
+   "s": "edbdd3ecfacb8bec82cb42878e3999582c3bd53d",
+   "t": 3216552,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6223/817/redeco-1.14.1-forge-1.20.1.jar"
+  },
+  {
+   "p": "mods/refinedstorage-1.12.4.jar",
+   "s": "ff9e83c81344d0bfe9e0bb53c6df00c7e0a39cf5",
+   "t": 3300191,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4844/585/refinedstorage-1.12.4.jar"
+  },
+  {
+   "p": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "s": "597d40920dcc935f963842c817dcc4901862ab14",
+   "t": 136923,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6231/176/resourcefulconfig-forge-1.20.1-2.1.3.jar"
+  },
+  {
+   "p": "mods/resourcefullib-forge-1.20.1-2.1.29.jar",
+   "s": "6fc590a7c56a720fec57e290cbb0a106efbb3ffa",
+   "t": 432753,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/5659/871/resourcefullib-forge-1.20.1-2.1.29.jar"
+  },
+  {
+   "p": "mods/rhino-forge-2001.2.3-build.10.jar",
+   "s": "c83c9b719a6bab33fbd2b3f2f680eb3adbfc1aa1",
+   "t": 1798244,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6186/971/rhino-forge-2001.2.3-build.10.jar"
+  },
+  {
+   "p": "mods/rightclickharvest-forge-4.6.1+1.20.1.jar",
+   "s": "539bfd7e456eec310707ca577e029fb9ace626c7",
+   "t": 288408,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7508/764/rightclickharvest-forge-4.6.1%2b1.20.1.jar"
+  },
+  {
+   "p": "mods/simpleradio-forge-1.20.1-4.5.7.9.jar",
+   "s": "af09cad4e10f41b727be0da5e47f09cd603a4a58",
+   "t": 1206013,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8277/550/simpleradio-forge-1.20.1-4.5.7.9.jar"
+  },
+  {
+   "p": "mods/smoothchunk-1.20.1-4.1.jar",
+   "s": "3e142e4a2e12db1c9a3777879cc021aff49da088",
+   "t": 14249,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/6296/598/smoothchunk-1.20.1-4.1.jar"
+  },
+  {
+   "p": "mods/sophisticatedbackpacks-1.20.1-3.24.67.2109.jar",
+   "s": "c8545de2e15e79ca1511417a8346ec8c107c40d7",
+   "t": 1159096,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8687/830/sophisticatedbackpacks-1.20.1-3.24.67.2109.jar"
+  },
+  {
+   "p": "mods/sophisticatedcore-1.20.1-1.3.84.2308.jar",
+   "s": "b77d093e3312a660594a08b043cf4966bfa3ba96",
+   "t": 1640160,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8705/513/sophisticatedcore-1.20.1-1.3.84.2308.jar"
+  },
+  {
+   "p": "mods/spark-1.10.53-forge.jar",
+   "s": "231fb325368c0660954f47bfb03493f5246fa4d1",
+   "t": 3114590,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4738/952/spark-1.10.53-forge.jar"
+  },
+  {
+   "p": "mods/supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+   "s": "f80f9eed728966adcfbcc848633e789645057281",
+   "t": 206584,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4715/408/supermartijn642configlib-1.1.8-forge-mc1.20.jar"
+  },
+  {
+   "p": "mods/supermartijn642corelib-1.1.24a-forge-mc1.20.1.jar",
+   "s": "3d0171588c7d1e4d1ab741dd864763b25dfcd75f",
+   "t": 559476,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8677/304/supermartijn642corelib-1.1.24a-forge-mc1.20.1.jar"
+  },
+  {
+   "p": "mods/trashslot-forge-1.20.1-15.1.5.jar",
+   "s": "80cb7633f57f485ccf10b4e9248ee6ce02d0e69e",
+   "t": 117983,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8019/497/trashslot-forge-1.20.1-15.1.5.jar"
+  },
+  {
+   "p": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "s": "cc94c3eecc325ea3066ee3cd8bf57142d1b11762",
+   "t": 4923439,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar"
+  },
+  {
+   "p": "mods/waystones-forge-1.20.1-14.1.20.jar",
+   "s": "cde06d0f1e9042fb2e0b536a4d2c5443d129dd51",
+   "t": 533738,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/7682/270/waystones-forge-1.20.1-14.1.20.jar"
+  },
+  {
+   "p": "mods/worldedit-mod-7.2.15.jar",
+   "s": "9c52765ca56f917ef8cbafc20e9a4f45c346508f",
+   "t": 5825402,
+   "m": "sempre",
+   "url": "https://edge.forgecdn.net/files/4586/218/worldedit-mod-7.2.15.jar"
+  },
+  {
+   "p": "racas/introducao.mp4",
+   "s": "81cf556083d10b720df0ec4031b9aa19ce6f1603",
+   "t": 294801083,
+   "m": "mudou",
+   "git": [
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.01",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.02",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.03",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.04",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.05",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.06",
+    "arquivos/81cf556083d10b720df0ec4031b9aa19ce6f1603.mp4.07"
+   ]
+  },
+  {
+   "p": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+   "s": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
+   "t": 567670,
+   "m": "uma",
+   "url": "https://edge.forgecdn.net/files/10018/768/ComplementaryUnbound_r5.10.1.zip"
+  }
+ ],
+ "novidades": [
+  {
+   "data": "25/12/2026 às 23:42",
+   "texto": "• Missões: correção na contagem dos itens\n• Raças: ajustes visuais\n• Bosses: correção no som\n• Mercado: pequenas melhorias\n• Magia: ajustes de equilíbrio\n• Mundo: menos lag ao explorar",
+   "g": 1
+  },
+  {
+   "data": "25/12/2026 às 15:13",
+   "texto": "Conteúdo novo e mods atualizados.",
+   "g": 1
+  },
+  {
+   "data": "25/12/2026 às 11:12",
+   "texto": "Correções e ajustes nas raças, mods atualizados, ajustes de configuração e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 18:47",
+   "texto": "Ajustes de configuração.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 17:55",
+   "texto": "Correções e ajustes nas raças, correções e ajustes nos bosses, ajustes nas missões, mods atualizados, melhorias de desempenho e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 04:42",
+   "texto": "Mods atualizados.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 04:37",
+   "texto": "Correções e ajustes nas raças, correções e ajustes nos bosses, ajustes nas missões e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 04:37",
+   "texto": "Correções e ajustes nas raças, correções e ajustes nos bosses, ajustes nas missões e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "24/12/2026 às 02:08",
+   "texto": "Correções e ajustes nas raças, ajustes nas missões e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "23/12/2026 às 22:23",
+   "texto": "Correções e ajustes nas raças, melhorias de desempenho e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "23/12/2026 às 20:16",
+   "texto": "Melhorias de desempenho, correções e ajustes nas raças, ajustes no mapa e correções de bugs.",
+   "g": 1
+  },
+  {
+   "data": "23/12/2026 às 18:49",
+   "texto": "Melhorias no launcher.",
+   "g": 1
+  }
+ ],
+ "launcher": {
+  "versao": "1.0.4",
+  "s": "fa75ecd74190a37e1af94a57df8e37cdc137ae61",
+  "t": 1698816,
+  "git": [
+   "arquivos/fa75ecd74190a37e1af94a57df8e37cdc137ae61.exe"
+  ]
+ }
+}
